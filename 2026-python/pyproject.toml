@@ -1,0 +1,6 @@
+[project]
+name = "2026-python"
+version = "0"
+
+[tool.setuptools]
+py-modules = ["util"]
