@@ -2,7 +2,7 @@ import inspect
 import os
 
 
-def input_str(path: str) -> str:
+def input_str(path: str = "./input") -> str:
     import_file: str | None = None
     for f in inspect.stack():
         f = f.filename
@@ -17,5 +17,5 @@ def input_str(path: str) -> str:
         return file.read().strip()
 
 
-def input_lines(path: str) -> list[str]:
+def input_lines(path: str = "./input") -> list[str]:
     return input_str(path).split("\n")
