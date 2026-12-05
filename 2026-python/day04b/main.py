@@ -2,8 +2,6 @@ from functools import reduce
 
 import util
 
-ALPHABET = "roygbv"
-
 
 def split_chunks(src: str, size: int) -> list[str]:
     return [src[i : i + size] for i in range(0, len(src), size)]
